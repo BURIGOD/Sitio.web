@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxco Un Lugar Mágico</title>
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <script src="bootstrap.bundle.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ENCABEZADO Y MENÚ -->
+    <section class="encabezado">
+        <div class="contenedor-encabezado">
+            <nav class="navbar navbar-expand bg-dark navbar-dark">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Taxco Mágico</a>
+                    <div class="navbar-nav ms-auto">
+                        <a class="nav-link active" aria-current="page" href="#Recorridos">Recorridos</a>
+                        <a class="nav-link" href="#Observa">Observa</a>
+                        
+                        <!-- Dropdown -->
+                        <div class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="LugaresDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Lugares
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="LugaresDropdown">
+                                <li><a class="dropdown-item" href="#SantaPrisca">Santa Prisca</a></li>
+                                <li><a class="dropdown-item" href="#VistaCristo">Vista del Cristo</a></li>
+                                <li><a class="dropdown-item" href="#Teleferico">Teleférico</a></li>
+                                <li><a class="dropdown-item" href="#PlazaBorda">Plaza Borda</a></li>
+                            </ul>
+                        </div>
+
+                        <a class="nav-link" href="#mapa">Ubicación</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="contenedor-mensajes text-center text-light py-5" id="Observa">
+                <h1>Taxco de Alarcón, Guerrero</h1>
+                <p>Un lugar para recordar por la belleza en lo simple</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ABOUT -->
+    <section class="section-about">
+        <div class="container my-5">
+            <h2 class="mb-4 text-center">Taxco (TX) Pueblo Mágico</h2>
+            <div class="card mb-3 shadow">
+                <div class="row g-0">
+                    <div class="col-md-5">
+                        <img src="img/iglesia.jpg" class="img-fluid rounded-start" alt="Iglesia en Taxco">
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <h5 class="card-text">
+                                Un lugar cuya localidad se estableció en el cerro (Huixteco) más grande de la región norte de Guerrero.
+                                Taxco (TX) no solo es hermoso por sus calles empedradas y su toque colonial, sino que también es
+                                bello por la gente que forma parte del pueblo mágico y la historia que hay detrás de cada
+                                callejón, de cada atracción y de cada detalle que ofrece este hermoso lugar que existe en el mundo.
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARRUSEL -->
+    <section class="section-carrusel" id="Observa">
+        <div class="container">
+            <h2 class="text-center mb-4">Observa algunas cosillas</h2>
+            <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="2000">
+                        <img src="img/atarde.jpg" class="d-block w-100" alt="Atardecer en Taxco">
+                        <div class="carousel-caption d-none d-md-block text-light">
+                            <h5>Atardecer en Taxco</h5>
+                            <p>La magia del ocaso en las montañas.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-bs-interval="2000">
+                        <img src="img/carro.jpg" class="d-block w-100" alt="Carro clásico en Taxco">
+                        <div class="carousel-caption d-none d-md-block text-light">
+                            <h5>Tradición y cultura</h5>
+                            <p>Un pueblo lleno de historia y vida.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/foto de otra.jpg" class="d-block w-100" alt="Vista panorámica">
+                        <div class="carousel-caption d-none d-md-block text-light">
+                            <h5>Vista panorámica</h5>
+                            <p>Un lugar que enamora a primera vista.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO -->
+    <div class="container my-5" id="Recorridos">
+        <h2 class="text-center mb-4">Sigue Viendo</h2>
+        <div class="ratio ratio-16x9">
+            <iframe src="vids/TaxcoVid.mp4" title="Video sobre Taxco" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- MAPA -->
+    <section class="section-mapa" id="mapa">
+        <div class="container">
+            <h2 class="text-center mb-4">Ubicación</h2>
+            <div class="ratio ratio-16x9">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.3923264627356!2d-99.60749262498597!3d18.556343082544146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cc4b33e3be8aeb%3A0x61ffa94cd86ba358!2sParroquia%20de%20Santa%20Prisca%20y%20San%20Sebasti%C3%A1n!5e0!3m2!1ses-419!2smx!4v1748558872401!5m2!1ses-419!2smx" 
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light text-center py-3 mt-4">
+        <p>© 2025 Taxco Mágico | Todos los derechos reservados</p>
+    </footer>
+
+    <script>
+        const myCarouselElement = document.querySelector('#carouselExampleDark');
+        const carousel = new bootstrap.Carousel(myCarouselElement, {
+            interval: 2000,
+            touch: false
+        });
+    </script>
+</body>
+</html>

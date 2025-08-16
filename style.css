@@ -1,0 +1,20 @@
+.contenedor-encabezado{
+    text-align: center;
+    background: fixed no-repeat 100%;
+    background-image: url("img/avenida.jpg");
+    height: 45vh;
+    background-size: cover;
+    background-color: rgba(57, 48, 213, 0.249);
+    background-blend-mode: darken;
+}
+.contenedor-encabezado h1{
+    margin-top: 6rem;
+}
+.contenedor-mensajes{
+    color: rgb(245, 245, 245);
+}
+.section-about .card{
+    box-shadow: 15px 13px 20px -10px rgba(0, 0, 0, 0.67);
+    -webkit-box-shadow: 15px 13px 20px -10px rgba(0,0,0,0.67);
+    -moz-box-shadow: 15px 13px 20px -10px rgba(0,0,0,0.67);
+}
